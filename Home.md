@@ -34,7 +34,7 @@
   * listEmployee함수는 전체 직원을 보여줌
   <img width="526" alt="readEmployee" src="https://user-images.githubusercontent.com/103670794/167250799-2a2126a6-3f6b-4471-b03e-c97967b234ad.PNG">
   ---           
-* void updateEmployee
+* updateEmployee
   * 직원 정보 수정
   * listEmployee함수를 통해 직원을 보여주고 해당 번호 선택하고 수정
   * 수정   
@@ -51,11 +51,11 @@
    
   * 삭제 후   
   <img width="425" alt="after_deleteEmployee" src="https://user-images.githubusercontent.com/103670794/167250965-a64ce7dc-a62e-4ece-bf6d-bc5cfca589ee.PNG">  
-* void saveData(Employee *a, int count)
+* saveData
   * 입력한 직원 정보 저장  
   <img width="258" alt="saveData" src="https://user-images.githubusercontent.com/103670794/167251079-e7c247ea-2554-45ba-9103-006e78f27625.PNG">
   
-* int loadData(Employee *a);
+* loadData
   * 실행파일을 시작할 때 저장한 파일이 있으면 불러오기  
 <img width="430" alt="loadData" src="https://user-images.githubusercontent.com/103670794/167251120-d9f46e9c-46e2-44d8-8153-28de2564e09b.PNG">
 
